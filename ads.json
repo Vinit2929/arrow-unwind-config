@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "revision": 1,
+  "testInterstitials": false,
+  "liveInterstitials": false,
+  "rewarded": true,
+  "classic11to30": 5,
+  "classic31to100": 4,
+  "classic101Plus": 3,
+  "endless": 4,
+  "gapMinutes": 5,
+  "sessionLimit": 4
+}
