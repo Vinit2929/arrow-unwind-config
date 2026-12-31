@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 2,
-  "testInterstitials": true,
+  "revision": 3,
+  "testInterstitials": false,
   "liveInterstitials": false,
   "rewarded": true,
   "classic11to30": 5,
